@@ -1,0 +1,8 @@
+one nonzero byte, q times the squared norm 1.1267375475799781 1.1280345036575454
+one nonzero byte, q times the squared norm 1.1267474926276009 1.1282453220655952
+one nonzero byte, q times the squared norm 1.1262889253121102 1.1270476881691138
+one nonzero byte, q times the squared norm 1.1263366388411882 1.1272683615332326
+any orientation, weight >= 2 0.061689920651351 0.04976709524551056 0.04307011053790305
+forward, weight >= 2 0.008804685792011144 0.005747679013034791 0.005643492986739582
+Fourier peak <= 1456/65536, nonzero fourth sum < 490²(2/15)/q
+q³ sum of source fourth powers, single and broad 2.1495810895247587 2.808651297744834

@@ -1,0 +1,10 @@
+PASS vanishing marginals of the introduction example for 210 choices of three-bit values
+PASS all 69 nonempty MixColumns minors over the AES field
+PASS 420 lengths, ten terminal rows and 256 intervals per quadratic
+PASS one active column 2015569/65536000 < 0.031
+PASS two or more active columns 111937605743/13743895347200 < 0.009
+PASS epsilon_2(9) < 2^-133
+PASS all eight supplied ten-round rows and their upward-rounded endpoints
+PASS exact marginal coefficient and final addition for the proposed ten-round result
+PASS supplied estimates imply epsilon_3(10) < 0.883838 x 2^-128 < 2^-128.178
+SCOPE these checks do not certify the ten-round analytic propagation reductions

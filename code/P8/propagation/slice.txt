@@ -1,0 +1,3 @@
+ordinary first * 65536 = 24427626496 / 16777216 second * 65536 = 23295902613504 / 68719476736
+dual first * 65536 = 22548578304 / 16777216 second * 65536 = 22849226014720 / 68719476736
+PASS both orientations, Gram diagonal and off-diagonal, every AES slope

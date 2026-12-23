@@ -1,0 +1,5 @@
+n = 1, W2 upper 713774.7721399491
+mean square, three centered, four 1.983600008052012 0.0024639937111703455 0.0017848968492457068
+n = 2, W2 upper 818010.2187061807
+PASS single column n = 1 four-round (2,4) target
+PASS single column n = 2 four-round (2,4) target

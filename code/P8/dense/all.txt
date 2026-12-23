@@ -1,0 +1,17 @@
+Regenerated new_local_events
+Regenerated sharp_gram_events
+Regenerated sharp_gram_pair
+Regenerated sharp_gram_single
+Regenerated next_source_means
+Regenerated sharp_gram_third
+three d split 2.3748725663753564e-07 0.00024989522410141313 6.007445016615151e-05 2.155769705184909e-05 0.00033176485857605126
+three sharpened from pairs 0.000261521242513339
+one-site bias cap 0.006068175044481546
+three-position law cap (times 2^28) 101
+t = 1 parts x 10^6 0.78970676 0.45026536
+t = 2 parts x 10^6 0.47558734 5.61960155 0.17625368
+t = 3 parts x 10^6 0.73731387 5.93969352 4.28995034 0.06724938
+t = 4 parts x 10^6 0.01028845 0.20338022 0.37758258 0.09735033 0.01016983
+q times full-active column bound 1.924439321212514e-05
+PASS single column n = 3 four-round (1,4) target
+PASS single column n = 4 four-round (1,4) target

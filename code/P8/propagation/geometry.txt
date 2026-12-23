@@ -1,0 +1,3 @@
+PASS 69 MixColumns minors and 256 projections of the graph of U
+PASS 6561 shortening patterns, 3237 nondegenerate, normalized Fourier scaling
+PASS exact-support counts for all degree-two intermediate blocks
